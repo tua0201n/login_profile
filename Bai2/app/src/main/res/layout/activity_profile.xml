@@ -4,7 +4,7 @@
     android:layout_height="match_parent"
     android:background="#E3F2FD">
 
-    <!-- Icon bánh răng góc phải -->
+    <!-- Nút cài đặt (icon bánh răng) -->
     <ImageView
         android:id="@+id/btnSettings"
         android:layout_width="32dp"
@@ -27,30 +27,29 @@
             android:layout_height="wrap_content"
             android:gravity="center_horizontal">
 
-            <!-- 🖼 Ảnh đại diện -->
+            <!-- Ảnh đại diện admin -->
             <ImageView
                 android:id="@+id/imgProfile"
                 android:layout_width="120dp"
                 android:layout_height="120dp"
-                android:src="@drawable/avatar_sample"
+                android:src="@drawable/avatar_admin"
                 android:layout_marginBottom="16dp"
                 android:layout_marginTop="8dp"
-                android:scaleType="centerCrop"
                 android:padding="4dp"
-                android:contentDescription="Profile Picture" />
+                android:contentDescription="Admin Avatar" />
 
-            <!-- Tên người dùng -->
+            <!-- Tên admin -->
             <TextView
                 android:id="@+id/tvProfileName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Profile Name"
+                android:text="Admin Đặng Văn Tài"
                 android:textSize="20sp"
                 android:textStyle="bold"
                 android:textColor="#000000"
                 android:layout_marginBottom="20dp" />
 
-            <!-- Thông tin bạn bè / follower -->
+            <!-- Thông tin bạn bè / followers -->
             <LinearLayout
                 android:orientation="horizontal"
                 android:gravity="center"
@@ -59,7 +58,7 @@
                 android:layout_marginBottom="20dp">
 
                 <TextView
-                    android:text="125\nFriends"
+                    android:text="300\nFriends"
                     android:gravity="center"
                     android:layout_width="0dp"
                     android:layout_weight="1"
@@ -67,7 +66,7 @@
                     android:textSize="16sp" />
 
                 <TextView
-                    android:text="250\nFollowers"
+                    android:text="520\nFollowers"
                     android:gravity="center"
                     android:layout_width="0dp"
                     android:layout_weight="1"
@@ -75,38 +74,53 @@
                     android:textSize="16sp" />
             </LinearLayout>
 
-            <!-- Thông tin cá nhân -->
+            <!-- Thông tin chi tiết -->
             <LinearLayout
                 android:orientation="vertical"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="#ffffff"
                 android:padding="12dp"
-                android:elevation="2dp">
+                android:elevation="2dp"
+                android:layout_marginBottom="10dp">
 
                 <TextView
-                    android:text="Email: mail@email.com"
+                    android:text="Email: admin@company.com"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="8dp" />
+                    android:layout_marginBottom="8dp"
+                    android:textSize="16sp" />
 
                 <TextView
-                    android:text="Phone: +99 999 555 222"
+                    android:text="Phone: +84 987 654 321"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="8dp" />
+                    android:layout_marginBottom="8dp"
+                    android:textSize="16sp" />
 
                 <TextView
-                    android:text="Skype: me007"
+                    android:text="Skype: admin_support"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="8dp" />
+                    android:layout_marginBottom="8dp"
+                    android:textSize="16sp" />
 
                 <TextView
-                    android:text="Web: cssauthor.com"
+                    android:text="Web: www.adminportal.vn"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp" />
             </LinearLayout>
+
+            <!-- Mô tả ngắn -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="“Luôn sẵn sàng hỗ trợ và quản lý hệ thống hiệu quả.”"
+                android:textStyle="italic"
+                android:textColor="#555555"
+                android:layout_marginTop="8dp"
+                android:gravity="center" />
 
         </LinearLayout>
     </ScrollView>
